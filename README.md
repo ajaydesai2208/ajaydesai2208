@@ -27,4 +27,4 @@ Occasionally, an unreasonable number of Chrome tabs.
 
 Usually cooking something, lifting something, hitting something with a racket, or reading about how someone built a company.
 
-[Portfolio ↗](https://ajay-desai-portfolio.vercel.app/)　 [LinkedIn ↗](https://www.linkedin.com/in/ajayhdesai)　 [Email ↗](mailto:ajayhnd1983@gmail.com)
+[Portfolio ↗](https://ajay-desai-portfolio.vercel.app/)　 [LinkedIn ↗](https://www.linkedin.com/in/ajayhdesai)　 [Email ↗](mailto:ajayhnd1973@gmail.com)
